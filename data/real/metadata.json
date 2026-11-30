@@ -1,0 +1,46 @@
+[
+  {
+    "slug": "san_francisco_ca",
+    "name": "San Francisco, CA",
+    "latitude": 37.7749,
+    "longitude": -122.4194,
+    "hours": 336,
+    "max_shortwave_radiation_wm2": 988.0,
+    "mean_cloud_cover_pct": 27.5,
+    "file": "data/real/open_meteo_san_francisco_ca_2024_06.csv",
+    "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.7749&longitude=-122.4194&start_date=2024-06-01&end_date=2024-06-14&hourly=shortwave_radiation%2Ctemperature_2m%2Ccloud_cover&timezone=UTC"
+  },
+  {
+    "slug": "austin_tx",
+    "name": "Austin, TX",
+    "latitude": 30.2672,
+    "longitude": -97.7431,
+    "hours": 336,
+    "max_shortwave_radiation_wm2": 973.0,
+    "mean_cloud_cover_pct": 38.6,
+    "file": "data/real/open_meteo_austin_tx_2024_06.csv",
+    "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.2672&longitude=-97.7431&start_date=2024-06-01&end_date=2024-06-14&hourly=shortwave_radiation%2Ctemperature_2m%2Ccloud_cover&timezone=UTC"
+  },
+  {
+    "slug": "dhaka_bd",
+    "name": "Dhaka, Bangladesh",
+    "latitude": 23.8103,
+    "longitude": 90.4125,
+    "hours": 336,
+    "max_shortwave_radiation_wm2": 870.0,
+    "mean_cloud_cover_pct": 71.4,
+    "file": "data/real/open_meteo_dhaka_bd_2024_06.csv",
+    "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=23.8103&longitude=90.4125&start_date=2024-06-01&end_date=2024-06-14&hourly=shortwave_radiation%2Ctemperature_2m%2Ccloud_cover&timezone=UTC"
+  },
+  {
+    "slug": "berlin_de",
+    "name": "Berlin, Germany",
+    "latitude": 52.52,
+    "longitude": 13.405,
+    "hours": 336,
+    "max_shortwave_radiation_wm2": 835.0,
+    "mean_cloud_cover_pct": 56.7,
+    "file": "data/real/open_meteo_berlin_de_2024_06.csv",
+    "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.52&longitude=13.405&start_date=2024-06-01&end_date=2024-06-14&hourly=shortwave_radiation%2Ctemperature_2m%2Ccloud_cover&timezone=UTC"
+  }
+]

@@ -1,0 +1,697 @@
+[
+  {
+    "case_id": "cloud-shock-01",
+    "category": "cloud_shock",
+    "description": "Dhaka Monsoon day 1 with midday cloud transient",
+    "real_solar_csv": "open_meteo_dhaka_bd_2024_06.csv",
+    "day_offset_hours": 0,
+    "solar_cliff_hours": [
+      11,
+      12,
+      13
+    ],
+    "solar_cliff_multiplier": 0.15,
+    "scenario": {
+      "scenario_id": "cloud-shock-01",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 200.0,
+      "battery_power_kw": 50.0,
+      "initial_soc_fraction": 0.35,
+      "solar_capacity_kwp": 180.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "cloud-shock-02",
+    "category": "cloud_shock",
+    "description": "San Francisco Marine Layer day 1 with midday cloud transient",
+    "real_solar_csv": "open_meteo_san_francisco_ca_2024_06.csv",
+    "day_offset_hours": 0,
+    "solar_cliff_hours": [
+      13,
+      14
+    ],
+    "solar_cliff_multiplier": 0.25,
+    "scenario": {
+      "scenario_id": "cloud-shock-02",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 200.0,
+      "battery_power_kw": 50.0,
+      "initial_soc_fraction": 0.39999999999999997,
+      "solar_capacity_kwp": 190.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "cloud-shock-03",
+    "category": "cloud_shock",
+    "description": "Berlin Variable Cloud day 1 with midday cloud transient",
+    "real_solar_csv": "open_meteo_berlin_de_2024_06.csv",
+    "day_offset_hours": 0,
+    "solar_cliff_hours": [
+      11,
+      12,
+      13
+    ],
+    "solar_cliff_multiplier": 0.15,
+    "scenario": {
+      "scenario_id": "cloud-shock-03",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 200.0,
+      "battery_power_kw": 50.0,
+      "initial_soc_fraction": 0.44999999999999996,
+      "solar_capacity_kwp": 200.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "cloud-shock-04",
+    "category": "cloud_shock",
+    "description": "Austin High-Temp Derate day 1 with midday cloud transient",
+    "real_solar_csv": "open_meteo_austin_tx_2024_06.csv",
+    "day_offset_hours": 0,
+    "solar_cliff_hours": [
+      13,
+      14
+    ],
+    "solar_cliff_multiplier": 0.25,
+    "scenario": {
+      "scenario_id": "cloud-shock-04",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 200.0,
+      "battery_power_kw": 50.0,
+      "initial_soc_fraction": 0.5,
+      "solar_capacity_kwp": 180.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "cloud-shock-05",
+    "category": "cloud_shock",
+    "description": "Dhaka Monsoon day 2 with midday cloud transient",
+    "real_solar_csv": "open_meteo_dhaka_bd_2024_06.csv",
+    "day_offset_hours": 24,
+    "solar_cliff_hours": [
+      11,
+      12,
+      13
+    ],
+    "solar_cliff_multiplier": 0.15,
+    "scenario": {
+      "scenario_id": "cloud-shock-05",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 200.0,
+      "battery_power_kw": 50.0,
+      "initial_soc_fraction": 0.35,
+      "solar_capacity_kwp": 190.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "cloud-shock-06",
+    "category": "cloud_shock",
+    "description": "San Francisco Marine Layer day 2 with midday cloud transient",
+    "real_solar_csv": "open_meteo_san_francisco_ca_2024_06.csv",
+    "day_offset_hours": 24,
+    "solar_cliff_hours": [
+      13,
+      14
+    ],
+    "solar_cliff_multiplier": 0.25,
+    "scenario": {
+      "scenario_id": "cloud-shock-06",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 200.0,
+      "battery_power_kw": 50.0,
+      "initial_soc_fraction": 0.39999999999999997,
+      "solar_capacity_kwp": 200.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "cloud-shock-07",
+    "category": "cloud_shock",
+    "description": "Berlin Variable Cloud day 2 with midday cloud transient",
+    "real_solar_csv": "open_meteo_berlin_de_2024_06.csv",
+    "day_offset_hours": 24,
+    "solar_cliff_hours": [
+      11,
+      12,
+      13
+    ],
+    "solar_cliff_multiplier": 0.15,
+    "scenario": {
+      "scenario_id": "cloud-shock-07",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 200.0,
+      "battery_power_kw": 50.0,
+      "initial_soc_fraction": 0.44999999999999996,
+      "solar_capacity_kwp": 180.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "cloud-shock-08",
+    "category": "cloud_shock",
+    "description": "Austin High-Temp Derate day 2 with midday cloud transient",
+    "real_solar_csv": "open_meteo_austin_tx_2024_06.csv",
+    "day_offset_hours": 24,
+    "solar_cliff_hours": [
+      13,
+      14
+    ],
+    "solar_cliff_multiplier": 0.25,
+    "scenario": {
+      "scenario_id": "cloud-shock-08",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 200.0,
+      "battery_power_kw": 50.0,
+      "initial_soc_fraction": 0.5,
+      "solar_capacity_kwp": 190.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "cloud-shock-09",
+    "category": "cloud_shock",
+    "description": "Dhaka Monsoon day 3 with midday cloud transient",
+    "real_solar_csv": "open_meteo_dhaka_bd_2024_06.csv",
+    "day_offset_hours": 48,
+    "solar_cliff_hours": [
+      11,
+      12,
+      13
+    ],
+    "solar_cliff_multiplier": 0.15,
+    "scenario": {
+      "scenario_id": "cloud-shock-09",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 200.0,
+      "battery_power_kw": 50.0,
+      "initial_soc_fraction": 0.35,
+      "solar_capacity_kwp": 200.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "cloud-shock-10",
+    "category": "cloud_shock",
+    "description": "San Francisco Marine Layer day 3 with midday cloud transient",
+    "real_solar_csv": "open_meteo_san_francisco_ca_2024_06.csv",
+    "day_offset_hours": 48,
+    "solar_cliff_hours": [
+      13,
+      14
+    ],
+    "solar_cliff_multiplier": 0.25,
+    "scenario": {
+      "scenario_id": "cloud-shock-10",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 200.0,
+      "battery_power_kw": 50.0,
+      "initial_soc_fraction": 0.39999999999999997,
+      "solar_capacity_kwp": 180.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "tariff-spike-01",
+    "category": "tariff_spike",
+    "description": "Time-of-use peak arbitrage stress variant #1",
+    "demand_multiplier": 1.0,
+    "scenario": {
+      "scenario_id": "tariff-spike-01",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 150.0,
+      "battery_power_kw": 40.0,
+      "initial_soc_fraction": 0.2,
+      "solar_capacity_kwp": 120.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "tariff-spike-02",
+    "category": "tariff_spike",
+    "description": "Time-of-use peak arbitrage stress variant #2",
+    "demand_multiplier": 1.08,
+    "scenario": {
+      "scenario_id": "tariff-spike-02",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 180.0,
+      "battery_power_kw": 50.0,
+      "initial_soc_fraction": 0.30000000000000004,
+      "solar_capacity_kwp": 140.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "tariff-spike-03",
+    "category": "tariff_spike",
+    "description": "Time-of-use peak arbitrage stress variant #3",
+    "demand_multiplier": 1.16,
+    "scenario": {
+      "scenario_id": "tariff-spike-03",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 210.0,
+      "battery_power_kw": 60.0,
+      "initial_soc_fraction": 0.4,
+      "solar_capacity_kwp": 160.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "tariff-spike-04",
+    "category": "tariff_spike",
+    "description": "Time-of-use peak arbitrage stress variant #4",
+    "demand_multiplier": 1.24,
+    "scenario": {
+      "scenario_id": "tariff-spike-04",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 240.0,
+      "battery_power_kw": 70.0,
+      "initial_soc_fraction": 0.5,
+      "solar_capacity_kwp": 120.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "tariff-spike-05",
+    "category": "tariff_spike",
+    "description": "Time-of-use peak arbitrage stress variant #5",
+    "demand_multiplier": 1.32,
+    "scenario": {
+      "scenario_id": "tariff-spike-05",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 270.0,
+      "battery_power_kw": 40.0,
+      "initial_soc_fraction": 0.2,
+      "solar_capacity_kwp": 140.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "tariff-spike-06",
+    "category": "tariff_spike",
+    "description": "Time-of-use peak arbitrage stress variant #6",
+    "demand_multiplier": 1.0,
+    "scenario": {
+      "scenario_id": "tariff-spike-06",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 150.0,
+      "battery_power_kw": 50.0,
+      "initial_soc_fraction": 0.30000000000000004,
+      "solar_capacity_kwp": 160.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "tariff-spike-07",
+    "category": "tariff_spike",
+    "description": "Time-of-use peak arbitrage stress variant #7",
+    "demand_multiplier": 1.08,
+    "scenario": {
+      "scenario_id": "tariff-spike-07",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 180.0,
+      "battery_power_kw": 60.0,
+      "initial_soc_fraction": 0.4,
+      "solar_capacity_kwp": 120.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "tariff-spike-08",
+    "category": "tariff_spike",
+    "description": "Time-of-use peak arbitrage stress variant #8",
+    "demand_multiplier": 1.16,
+    "scenario": {
+      "scenario_id": "tariff-spike-08",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 210.0,
+      "battery_power_kw": 70.0,
+      "initial_soc_fraction": 0.5,
+      "solar_capacity_kwp": 140.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "tariff-spike-09",
+    "category": "tariff_spike",
+    "description": "Time-of-use peak arbitrage stress variant #9",
+    "demand_multiplier": 1.24,
+    "scenario": {
+      "scenario_id": "tariff-spike-09",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 240.0,
+      "battery_power_kw": 40.0,
+      "initial_soc_fraction": 0.2,
+      "solar_capacity_kwp": 160.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "tariff-spike-10",
+    "category": "tariff_spike",
+    "description": "Time-of-use peak arbitrage stress variant #10",
+    "demand_multiplier": 1.32,
+    "scenario": {
+      "scenario_id": "tariff-spike-10",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 270.0,
+      "battery_power_kw": 50.0,
+      "initial_soc_fraction": 0.30000000000000004,
+      "solar_capacity_kwp": 120.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "boundary-edge-01",
+    "category": "boundary_edge",
+    "description": "Boundary edge: init_soc=0.0, cap=200.0kWh, P=50.0kW, export=False",
+    "scenario": {
+      "scenario_id": "boundary-edge-01",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 200.0,
+      "battery_power_kw": 50.0,
+      "initial_soc_fraction": 0.0,
+      "solar_capacity_kwp": 350.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": false
+    }
+  },
+  {
+    "case_id": "boundary-edge-02",
+    "category": "boundary_edge",
+    "description": "Boundary edge: init_soc=1.0, cap=200.0kWh, P=50.0kW, export=False",
+    "scenario": {
+      "scenario_id": "boundary-edge-02",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 200.0,
+      "battery_power_kw": 50.0,
+      "initial_soc_fraction": 1.0,
+      "solar_capacity_kwp": 350.0,
+      "tariff_id": "flat-standard",
+      "allow_export": false
+    }
+  },
+  {
+    "case_id": "boundary-edge-03",
+    "category": "boundary_edge",
+    "description": "Boundary edge: init_soc=0.0, cap=100.0kWh, P=15.0kW, export=True",
+    "scenario": {
+      "scenario_id": "boundary-edge-03",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 100.0,
+      "battery_power_kw": 15.0,
+      "initial_soc_fraction": 0.0,
+      "solar_capacity_kwp": 200.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "boundary-edge-04",
+    "category": "boundary_edge",
+    "description": "Boundary edge: init_soc=1.0, cap=100.0kWh, P=15.0kW, export=True",
+    "scenario": {
+      "scenario_id": "boundary-edge-04",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 100.0,
+      "battery_power_kw": 15.0,
+      "initial_soc_fraction": 1.0,
+      "solar_capacity_kwp": 200.0,
+      "tariff_id": "flat-standard",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "boundary-edge-05",
+    "category": "boundary_edge",
+    "description": "Boundary edge: init_soc=0.05, cap=80.0kWh, P=20.0kW, export=False",
+    "scenario": {
+      "scenario_id": "boundary-edge-05",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 80.0,
+      "battery_power_kw": 20.0,
+      "initial_soc_fraction": 0.05,
+      "solar_capacity_kwp": 400.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": false
+    }
+  },
+  {
+    "case_id": "boundary-edge-06",
+    "category": "boundary_edge",
+    "description": "Boundary edge: init_soc=0.95, cap=80.0kWh, P=20.0kW, export=False",
+    "scenario": {
+      "scenario_id": "boundary-edge-06",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 80.0,
+      "battery_power_kw": 20.0,
+      "initial_soc_fraction": 0.95,
+      "solar_capacity_kwp": 400.0,
+      "tariff_id": "flat-standard",
+      "allow_export": false
+    }
+  },
+  {
+    "case_id": "boundary-edge-07",
+    "category": "boundary_edge",
+    "description": "Boundary edge: init_soc=0.5, cap=50.0kWh, P=10.0kW, export=False",
+    "scenario": {
+      "scenario_id": "boundary-edge-07",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 50.0,
+      "battery_power_kw": 10.0,
+      "initial_soc_fraction": 0.5,
+      "solar_capacity_kwp": 300.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": false
+    }
+  },
+  {
+    "case_id": "boundary-edge-08",
+    "category": "boundary_edge",
+    "description": "Boundary edge: init_soc=0.0, cap=300.0kWh, P=25.0kW, export=True",
+    "scenario": {
+      "scenario_id": "boundary-edge-08",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 300.0,
+      "battery_power_kw": 25.0,
+      "initial_soc_fraction": 0.0,
+      "solar_capacity_kwp": 100.0,
+      "tariff_id": "flat-standard",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "boundary-edge-09",
+    "category": "boundary_edge",
+    "description": "Boundary edge: init_soc=1.0, cap=300.0kWh, P=25.0kW, export=False",
+    "scenario": {
+      "scenario_id": "boundary-edge-09",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 300.0,
+      "battery_power_kw": 25.0,
+      "initial_soc_fraction": 1.0,
+      "solar_capacity_kwp": 250.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": false
+    }
+  },
+  {
+    "case_id": "boundary-edge-10",
+    "category": "boundary_edge",
+    "description": "Boundary edge: init_soc=0.1, cap=120.0kWh, P=15.0kW, export=True",
+    "scenario": {
+      "scenario_id": "boundary-edge-10",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 120.0,
+      "battery_power_kw": 15.0,
+      "initial_soc_fraction": 0.1,
+      "solar_capacity_kwp": 150.0,
+      "tariff_id": "flat-standard",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "multi-obj-01",
+    "category": "multi_objective_conflict",
+    "description": "Evening carbon surge (x1.5) vs off-peak tariff",
+    "evening_carbon_multiplier": 1.5,
+    "scenario": {
+      "scenario_id": "multi-obj-01",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 220.0,
+      "battery_power_kw": 55.0,
+      "initial_soc_fraction": 0.4,
+      "solar_capacity_kwp": 140.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "multi-obj-02",
+    "category": "multi_objective_conflict",
+    "description": "Evening carbon surge (x1.6) vs off-peak tariff",
+    "evening_carbon_multiplier": 1.6,
+    "scenario": {
+      "scenario_id": "multi-obj-02",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 220.0,
+      "battery_power_kw": 55.0,
+      "initial_soc_fraction": 0.45,
+      "solar_capacity_kwp": 155.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "multi-obj-03",
+    "category": "multi_objective_conflict",
+    "description": "Evening carbon surge (x1.7) vs off-peak tariff",
+    "evening_carbon_multiplier": 1.7,
+    "scenario": {
+      "scenario_id": "multi-obj-03",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 220.0,
+      "battery_power_kw": 55.0,
+      "initial_soc_fraction": 0.5,
+      "solar_capacity_kwp": 170.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "multi-obj-04",
+    "category": "multi_objective_conflict",
+    "description": "Evening carbon surge (x1.8) vs off-peak tariff",
+    "evening_carbon_multiplier": 1.8,
+    "scenario": {
+      "scenario_id": "multi-obj-04",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 220.0,
+      "battery_power_kw": 55.0,
+      "initial_soc_fraction": 0.55,
+      "solar_capacity_kwp": 140.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "multi-obj-05",
+    "category": "multi_objective_conflict",
+    "description": "Evening carbon surge (x1.9) vs off-peak tariff",
+    "evening_carbon_multiplier": 1.9,
+    "scenario": {
+      "scenario_id": "multi-obj-05",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 220.0,
+      "battery_power_kw": 55.0,
+      "initial_soc_fraction": 0.4,
+      "solar_capacity_kwp": 155.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "multi-obj-06",
+    "category": "multi_objective_conflict",
+    "description": "Evening carbon surge (x2.0) vs off-peak tariff",
+    "evening_carbon_multiplier": 2.0,
+    "scenario": {
+      "scenario_id": "multi-obj-06",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 220.0,
+      "battery_power_kw": 55.0,
+      "initial_soc_fraction": 0.45,
+      "solar_capacity_kwp": 170.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "multi-obj-07",
+    "category": "multi_objective_conflict",
+    "description": "Evening carbon surge (x2.1) vs off-peak tariff",
+    "evening_carbon_multiplier": 2.1,
+    "scenario": {
+      "scenario_id": "multi-obj-07",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 220.0,
+      "battery_power_kw": 55.0,
+      "initial_soc_fraction": 0.5,
+      "solar_capacity_kwp": 140.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "multi-obj-08",
+    "category": "multi_objective_conflict",
+    "description": "Evening carbon surge (x2.2) vs off-peak tariff",
+    "evening_carbon_multiplier": 2.2,
+    "scenario": {
+      "scenario_id": "multi-obj-08",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 220.0,
+      "battery_power_kw": 55.0,
+      "initial_soc_fraction": 0.55,
+      "solar_capacity_kwp": 155.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "multi-obj-09",
+    "category": "multi_objective_conflict",
+    "description": "Evening carbon surge (x2.3) vs off-peak tariff",
+    "evening_carbon_multiplier": 2.3,
+    "scenario": {
+      "scenario_id": "multi-obj-09",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 220.0,
+      "battery_power_kw": 55.0,
+      "initial_soc_fraction": 0.4,
+      "solar_capacity_kwp": 170.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  },
+  {
+    "case_id": "multi-obj-10",
+    "category": "multi_objective_conflict",
+    "description": "Evening carbon surge (x2.4) vs off-peak tariff",
+    "evening_carbon_multiplier": 2.4,
+    "scenario": {
+      "scenario_id": "multi-obj-10",
+      "horizon_hours": 24,
+      "battery_capacity_kwh": 220.0,
+      "battery_power_kw": 55.0,
+      "initial_soc_fraction": 0.45,
+      "solar_capacity_kwp": 140.0,
+      "tariff_id": "time-of-use-a",
+      "allow_export": true
+    }
+  }
+]
